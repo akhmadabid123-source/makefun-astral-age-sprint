@@ -1,0 +1,7 @@
+shot-*.png
+still-*.png
+seg-*.mp4
+video-novideo.mp4
+segments.txt
+pad.wav
+__pycache__/
